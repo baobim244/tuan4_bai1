@@ -1,0 +1,12 @@
+name: bt61
+description: "Ứng dụng Onboarding UTH"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0 # Hoặc phiên bản SDK bạn đang dùng
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

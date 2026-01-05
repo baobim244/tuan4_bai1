@@ -1,0 +1,20 @@
+name: bt61
+description: "Bai tap Onboarding UTH"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test: # <--- ĐẢM BẢO CÓ DÒNG NÀY
+    sdk: flutter # <--- VÀ DÒNG NÀY
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
